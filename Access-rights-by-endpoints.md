@@ -24,13 +24,13 @@
 
 | Visitor | User | Admin | Exiled | Moderator | Muted  | Banned | Author / Owner |
 |:-------:|:----:|:-----:|:------:|:---------:|:------:|:------:|:--------------:|
-| ✓       | ✓    | ✓     | ✓      | –         | –      | –      | –              |
+| ✓       | ✓    | ✓     | ✕      | –         | –      | –      | –              |
 
 #### GET /api/exiles/:id.json
 
 | Visitor | User | Admin | Exiled | Moderator | Muted  | Banned | Author / Owner |
 |:-------:|:----:|:-----:|:------:|:---------:|:------:|:------:|:--------------:|
-| ✓       | ✓    | ✓     | ✓      | –         | –      | –      | –              |
+| ✓       | ✓    | ✓     | ✕      | –         | –      | –      | –              |
 
 #### POST /api/exiles.json
 
